@@ -22,6 +22,9 @@ logging:
 
 # Actuator features (endpoint /actuator)
 management:
+  info:
+    env:
+      enabled: true
   health:
     db:
       enabled: true
