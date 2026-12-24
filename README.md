@@ -8,8 +8,8 @@ This is an API REST based app ready for you to fork and code.
 
 ## Features
 
-* Java 11 based
-* Spring Boot 2.5 based
+* Java 17 based
+* Spring Boot 4.2 based
 * Swagger ready 
 * Simple API
 * Simple Unit test
